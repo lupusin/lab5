@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Лабораторная работа №5</h2>
+
+<div style="margin-bottom: 30px;">
+    <p style="color: #d4acac; margin-bottom: 10px;">Добро пожаловать, <strong>{{ user.name }}</strong>!</p>
+    <p style="color: #b9adad;">Email: {{ user.email }}</p>
+</div>
+
+<div style="background: #a32525; padding: 20px; border-radius: 6px; margin: 25px 0;">
+    <h3 style="color: #333; margin-top: 0;">О лабораторной работе</h3>
+    <p style="color: #555; line-height: 1.5;">
+        Сделали: Лапшин, Гапшис
+    </p>
+</div>
+
+<a href="{{ url_for('logout') }}" style="display: block; text-align: center; background: #113494; color: rgb(24, 167, 36); padding: 12px; border-radius: 4px; text-decoration: none;">
+    Выйти из системы
+</a>
+{% endblock %}
